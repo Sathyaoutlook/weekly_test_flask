@@ -1,0 +1,23 @@
+body {
+    font-family: 'Arial', sans-serif;
+    padding: 40px;
+    background-color: #f0f8ff;
+}
+.container {
+    max-width: 600px;
+    margin: auto;
+}
+ul {
+    list-style-type: none;
+    padding-left: 0;
+}
+li {
+    background: #fff;
+    margin-bottom: 10px;
+    padding: 10px;
+    border-radius: 6px;
+    box-shadow: 0 0 5px #ccc;
+}
+a {
+    margin-right: 10px;
+}

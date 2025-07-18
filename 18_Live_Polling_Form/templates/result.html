@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Poll Result</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+    <div class="poll-box">
+        <h2>Thanks for voting!</h2>
+        <p class="highlight {{ choice|lower }}">You selected: <strong>{{ choice }}</strong></p>
+        <a href="{{ url_for('poll') }}">Vote Again</a>
+    </div>
+</body>
+</html>

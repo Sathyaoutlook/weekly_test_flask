@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Weather in {{ city }}</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+    <h1>Weather Report: {{ city|capitalize }}</h1>
+    <div class="card">
+        {% if weather.condition == 'sunny' %}
+            <img src="{{ url_for('static', filename='images/sunny.png') }}" alt="Sunny">
+        {% elif weather.condition == 'cloudy' %}
+            <img src="{{ url_for('static', filename='images/cloudy.png') }}" alt="Cloudy">
+        {% elif weather.condition == 'rainy' %}
+            <img src="{{ url_for('static', filename='images/rainy.png') }}" alt="Rainy">
+        {% elif weather.condition == 'hot' %}
+            <img src="{{ url_for('static', filename='images/hot.png') }}" alt="Hot">
+        {% else %}
+            <img src="{{ url_for('static', filename='images/unknown.png') }}" alt="Unknown">
+        {% endif %}
+
+        <p>Temperature: {{ weather.temp }}° {{ unit|capitalize }}</p>
+        <p>Condition: {{ weather.condition|capitalize }}</p>
+    </div>
+</body>
+</html>

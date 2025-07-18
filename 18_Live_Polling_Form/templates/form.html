@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Live Poll</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+    <div class="poll-box">
+        <h2>Do you support the new policy?</h2>
+        <form method="POST">
+            <input type="radio" name="choice" value="Yes" required> Yes<br>
+            <input type="radio" name="choice" value="No"> No<br>
+            <input type="radio" name="choice" value="Neutral"> Neutral<br><br>
+            <button type="submit">Submit Vote</button>
+        </form>
+    </div>
+</body>
+</html>

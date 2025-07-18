@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Email Template Form</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+    <div class="form-box">
+        <h2>HTML Email Template Preview</h2>
+        <form method="POST">
+            <label>Email Title:</label><br>
+            <input type="text" name="title" required><br><br>
+
+            <label>Email Body (use {{ name }}, {{ date }}, etc.):</label><br>
+            <textarea name="body" rows="10" required></textarea><br><br>
+
+            <button type="submit">Preview Email</button>
+        </form>
+    </div>
+</body>
+</html>

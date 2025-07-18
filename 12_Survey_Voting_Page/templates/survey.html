@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Survey</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <h1>What's your favorite programming language?</h1>
+        <form method="POST">
+            <label><input type="radio" name="language" value="Python" required> Python</label><br>
+            <label><input type="radio" name="language" value="JavaScript"> JavaScript</label><br>
+            <label><input type="radio" name="language" value="Java"> Java</label><br>
+            <label><input type="radio" name="language" value="C++"> C++</label><br><br>
+            <button type="submit">Submit Vote</button>
+        </form>
+    </div>
+</body>
+</html>

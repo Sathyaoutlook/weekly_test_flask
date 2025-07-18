@@ -1,0 +1,16 @@
+{% extends "base.html" %}
+
+{% block content %}
+<h2>User Bio Card</h2>
+<div class="card">
+    <h3>{{ name }}</h3>
+    <p><strong>Age:</strong> {{ age }}</p>
+    <p><strong>Hobbies:</strong></p>
+    <ul>
+        {% for hobby in hobbies %}
+        <li>{{ hobby }}</li>
+        {% endfor %}
+    </ul>
+</div>
+<a href="{{ url_for('bio_card') }}">Back</a>
+{% endblock %}

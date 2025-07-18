@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Book Recommendation</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+    <h1>Choose Your Favorite Genre</h1>
+    <form method="POST">
+        <input type="text" name="genre" placeholder="e.g. fantasy, sci-fi, mystery, romance" required>
+        <button type="submit">Get Recommendations</button>
+    </form>
+</body>
+</html>

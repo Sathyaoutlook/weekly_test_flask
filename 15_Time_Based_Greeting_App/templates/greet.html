@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Time Greeting</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <h1>Time-Based Greeting</h1>
+
+        {% if greeting %}
+            <h2>{{ greeting }}!</h2>
+            <p>The hour you entered: {{ hour }}</p>
+        {% else %}
+            <p>Please enter the hour in the URL like this: <br>
+               <code>?hour=9</code>
+            </p>
+        {% endif %}
+    </div>
+</body>
+</html>

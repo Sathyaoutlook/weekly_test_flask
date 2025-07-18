@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Thank You</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <h1>Thank You for Voting!</h1>
+        {% if vote == "Python" %}
+            <p>You voted for Python. Great choice for versatility!</p>
+        {% elif vote == "JavaScript" %}
+            <p>You chose JavaScript – the king of the web!</p>
+        {% elif vote == "Java" %}
+            <p>Java is known for its reliability and scalability!</p>
+        {% elif vote == "C++" %}
+            <p>C++ – powerful and efficient!</p>
+        {% else %}
+            <p>Interesting choice!</p>
+        {% endif %}
+    </div>
+</body>
+</html>

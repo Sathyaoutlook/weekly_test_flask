@@ -1,0 +1,38 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #eef2f3;
+    padding: 50px;
+    text-align: center;
+}
+
+.poll-box {
+    background-color: white;
+    padding: 30px;
+    max-width: 400px;
+    margin: auto;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.highlight {
+    font-size: 18px;
+    padding: 10px;
+    margin-top: 20px;
+    border-radius: 5px;
+    display: inline-block;
+}
+
+.highlight.yes {
+    background-color: #c8f7c5;
+    color: #2e7d32;
+}
+
+.highlight.no {
+    background-color: #ffcdd2;
+    color: #c62828;
+}
+
+.highlight.neutral {
+    background-color: #fff3cd;
+    color: #856404;
+}

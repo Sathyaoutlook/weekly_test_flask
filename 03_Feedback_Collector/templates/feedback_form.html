@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Feedback Collector</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+    <h1>Submit Your Feedback</h1>
+    <form method="POST" action="{{ url_for('submit') }}">
+        <label>Name:</label><br>
+        <input type="text" name="name"><br><br>
+
+        <label>Feedback:</label><br>
+        <textarea name="message"></textarea><br><br>
+
+        <input type="submit" value="Submit Feedback">
+    </form>
+</body>
+</html>
